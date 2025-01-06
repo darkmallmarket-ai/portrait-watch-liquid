@@ -1,0 +1,14 @@
+{
+  "sections": {
+    "main": {
+      "type": "faceseek-widget",
+      "settings": {
+        "heading": "Find copies of your portraits",
+        "widget": "face"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
